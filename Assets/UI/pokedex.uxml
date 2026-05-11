@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Image source="project://database/Assets/UI/pokedex.png?fileID=2800000&amp;guid=d04c72037752f40449f659e4dfbfa1c6&amp;type=3#pokedex" scale-mode="StretchToFill" style="height: 1536px; position: relative; width: 820px; visibility: visible; align-items: flex-start; justify-content: flex-end; align-self: stretch; align-content: flex-end; aspect-ratio: auto;">
+        <ui:VisualElement style="flex-grow: 1; flex-direction: column-reverse; align-items: center; align-self: center; height: auto; justify-content: center; align-content: flex-end; width: 417px; margin-left: 134px; padding-left: 8px; margin-right: 265px; padding-right: 8px; padding-bottom: 8px; margin-bottom: 96px; margin-top: 1345px; padding-top: 8px;">
+            <ui:Label text="DETECTANDO..." name="TargetLabel" style="padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; -unity-font-definition: url(&quot;project://database/Assets/UI/monogram.ttf?fileID=12800000&amp;guid=600168d655a942c40a88cbeb9cc497f3&amp;type=3#monogram&quot;); -unity-text-align: middle-center; font-size: 64px;"/>
+        </ui:VisualElement>
+    </ui:Image>
+</ui:UXML>

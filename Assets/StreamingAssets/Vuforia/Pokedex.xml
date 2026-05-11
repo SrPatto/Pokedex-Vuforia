@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="squirtle" size="1.000000 1.102564" />
+    <ImageTarget name="snorlax" size="1.000000 0.986667" />
+    <ImageTarget name="ponyta" size="1.000000 1.000000" />
+    <ImageTarget name="jolteon" size="1.000000 1.020833" />
+    <ImageTarget name="jigglypuff" size="1.000000 0.918367" />
+    <ImageTarget name="gengar" size="1.000000 0.822785" />
+    <ImageTarget name="eevee" size="1.000000 0.959184" />
+    <ImageTarget name="ditto" size="1.000000 0.680851" />
+    <ImageTarget name="charmander" size="1.000000 1.000000" />
+    <ImageTarget name="bulbasaur" size="1.000000 1.027027" />
+    <ImageTarget name="pikachu" size="1.000000 1.000000" />
+  </Tracking>
+</QCARConfig>

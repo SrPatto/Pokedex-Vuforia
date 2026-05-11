@@ -1,0 +1,39 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# Visual Studio y Rider
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Asset Store Tools
+/Assets/AssetStoreTools*
+
+# Ignorar archivos temporales de Vuforia
+/Assets/Vuforia/Databases/TargetData/
+
+# Ignorar archivos locales y configuraciones
+.DS_Store
+*.app
+*.apk
+*.mp4
+*.exe
